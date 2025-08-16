@@ -1,0 +1,52 @@
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: ghostwhite;
+    color: #36454F;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: black;
+    color: whitesmoke;
+    text-align: center;
+    padding: 30px;
+}
+
+.salas-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.sala-card {
+    background-color: #A9A9A9;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    margin: 15px;
+    padding: 25px;
+    text-align: center;
+    width: 280px;
+    transition: transform 0.3s ease;
+}
+
+.sala-card:hover {
+    transform: translateY(-5px);
+}
+
+.sala-card h2 {
+    color: black;
+    margin-top: 0;
+}
+
+.sala-card button {
+    background-color: whitesmoke;
+    color: #333333;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+}
